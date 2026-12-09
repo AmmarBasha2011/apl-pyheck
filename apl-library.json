@@ -1,20 +1,20 @@
 {
-  "name": "pyheck",
-  "package": "pyheck",
-  "version": "1.0.0",
-  "title": "مكتبة pyheck — مكتبة pyheck للغة APL للغة APL",
-  "description": "مكتبة pyheck للغة APL. كلمات عربية للغة APL تلف حزمة pyheck.",
-  "entry": "pyheck_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyheck"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyheck"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyheck"
+ "name": "pyheck",
+ "package": "pyheck",
+ "version": "1.0.0",
+ "title": "مكتبة pyheck للغة APL",
+ "description": "مكتبة pyheck للغة APL. كلمات عربية للغة APL تلف حزمة pyheck.",
+ "entry": "pyheck_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyheck"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyheck"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyheck"
 }
