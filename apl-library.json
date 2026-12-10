@@ -3,7 +3,7 @@
  "package": "pyheck",
  "version": "1.0.0",
  "title": "مكتبة pyheck للغة APL",
- "description": "مكتبة pyheck للغة APL. كلمات عربية للغة APL تلف حزمة pyheck.",
+ "description": "تحويل حالة الأحرف بأسماء عربية: snake وtitle وkebab.",
  "entry": "pyheck_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
